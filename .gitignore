@@ -1,0 +1,15 @@
+# Ejecutables generados por make
+red_trafico
+red_trafico_mpi
+*.o
+
+# Trazas y figuras regenerables (make run-mpi / python3 graficar_cargas.py)
+resultados*.csv
+semaforos*.csv
+metricas*.csv
+*.png
+*.gif
+
+# Entornos de Python
+.venv/
+__pycache__/
